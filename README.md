@@ -74,6 +74,7 @@ The **AI content creation landscape** is growing rapidly, with startups offering
 ### All-in-One Tools 🌐  
 - **[Canva AI](https://www.canva.com/features/magic-write/)** – AI-assisted design tools for creators. `Freemium` `Proprietary`
 - **[Epicly AI](https://www.epicly.ai/)** – AI-powered Script, Voiceover and Audio Ad Creation for brands. `Paid` `Proprietary`
+- **[ReMynd](https://remyndai.com)** – macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - **[Runway AI](https://runwayml.com/)** – Multi-purpose generative AI tools. `Freemium` `Proprietary`
 - **[Synthesia](https://www.synthesia.io/)** – Create videos with AI avatars and voiceovers. `Paid` `Proprietary`
 
