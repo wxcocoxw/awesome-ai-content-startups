@@ -78,6 +78,7 @@ The **AI content creation landscape** is growing rapidly, with startups offering
 - **[Synthesia](https://www.synthesia.io/)** – Create videos with AI avatars and voiceovers. `Paid` `Proprietary`
 
 ### AI Development Tools 🛠️
+- **[Ace Data Cloud](https://platform.acedata.cloud/)** – Hosted APIs for image, video and audio workflows, with task IDs to retrieve asynchronous results. `Paid` `Proprietary`
 - **[Hugging Face](https://huggingface.co/)** – AI model hosting and development platform. `Freemium` `Open Source/Proprietary`
 - **[Modal](https://modal.com/)** – Infrastructure for running AI applications. `Freemium` `Proprietary`
 - **[Replicate](https://replicate.com/)** – Platform for running AI models in the cloud. `Paid` `Proprietary`
