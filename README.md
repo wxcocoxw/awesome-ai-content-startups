@@ -68,6 +68,7 @@ The **AI content creation landscape** is growing rapidly, with startups offering
 - **[Copy.ai](https://www.copy.ai/)** – AI-powered copywriting tools for marketing and sales. `Freemium` `Proprietary`
 - **[Grammarly](https://www.grammarly.com/)** – AI-powered writing enhancement and editing. `Freemium` `Proprietary`
 - **[Jasper AI](https://www.jasper.ai/)** – AI content writing for businesses and creators. `Paid` `Proprietary`
+- **[Sofia](https://www.sofia-post.com/en)** – Generates captions from business photos and adapts the wording to each social network.
 - **[Sudowrite](https://www.sudowrite.com/)** – AI writing assistant for novelists and storytellers. `Paid` `Proprietary`
 - **[WriteSonic](https://writesonic.com/)** – AI writing tool for marketing and content creation. `Freemium` `Proprietary`
 
