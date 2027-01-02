@@ -40,6 +40,7 @@ The **AI content creation landscape** is growing rapidly, with startups offering
 ### Video Creation 🎥  
 - **[D-ID](https://www.d-id.com/)** – Digital people and talking avatar creation platform. `Freemium` `Proprietary`
 - **[Fliki](https://fliki.ai/)** – AI-powered video creation for creators. `Freemium` `Proprietary`
+- **[GenPlenty](https://genplenty.com/)** – Animate a product photo using written directions for subject or camera movement. `Paid` `Proprietary`
 - **[HeyGen](https://www.heygen.com/)** – AI video generation platform for business communication. `Paid` `Proprietary`
 - **[Luma Labs](https://lumalabs.ai/)** – 3D video capture and editing powered by AI. `Freemium` `Proprietary`
 - **[Pictory AI](https://pictory.ai/)** – Automatic video creation from text or long-form content. `Paid` `Proprietary`
